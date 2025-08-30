@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Course Manager</h1>
+</header>
+
+<nav>
+  <button onclick="showPage('semesters')">Semesters</button>
+  <button onclick="showPage('courses')">Courses</button>
+</nav>
+
+<div class="container">
+
+  <!-- Semesters Page -->
+  <div id="semestersPage">
+    <h2>Semesters</h2>
+    <input type="text" id="semesterInput" placeholder="Enter semester name" />
+    <button class="add-btn" onclick="addSemester()">Add Semester</button>
+    <button class="view-btn" onclick="loadSemesters()">View All Semesters</button>
+    <ul id="semesterList"></ul>
+  </div>
+
+  <!-- Courses Page -->
+  <div id="coursesPage" class="hidden">
+    <h2>Courses</h2>
+    <input type="text" id="courseId" placeholder="Course ID" />
+    <input type="text" id="courseName" placeholder="Course Name" />
+    <input type="number" id="courseCredits" placeholder="Credits" min="1" max="6" />
+    <select id="courseSemester"></select>
+    <button class="add-btn" onclick="addCourse()">Add Course</button>
+    <button class="view-btn" onclick="loadCourses()">View All Courses</button>
+    <ul id="courseList"></ul>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
